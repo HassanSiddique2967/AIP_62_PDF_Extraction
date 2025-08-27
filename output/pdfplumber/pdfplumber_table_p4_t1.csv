@@ -1,0 +1,23 @@
+Class,Actual Count,YOLOv8 Count,RCNN Count,YOLOv8 Accuracy
+"Cars
+Trucks
+Motorcycles
+Pedestrians
+Rest","72
+15
+8
+5
+6","71
+15
+8
+5
+6","64
+12
+6
+4
+5","98.6%
+100%
+100%
+100%
+100%"
+Total,106,105,91,99.0%

@@ -1,0 +1,20 @@
+[
+  {
+    "page": 4,
+    "xref": 8,
+    "ext": "png",
+    "width": 1277,
+    "height": 807,
+    "colorspace": 3,
+    "fname": "output\\pymupdf\\images\\p4_img1.png"
+  },
+  {
+    "page": 5,
+    "xref": 12,
+    "ext": "png",
+    "width": 1247,
+    "height": 801,
+    "colorspace": 3,
+    "fname": "output\\pymupdf\\images\\p5_img1.png"
+  }
+]

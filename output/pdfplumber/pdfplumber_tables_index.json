@@ -1,0 +1,14 @@
+[
+  {
+    "page": 4,
+    "table_index": 1,
+    "csv": "output\\pdfplumber\\pdfplumber_table_p4_t1.csv",
+    "rows": 3
+  },
+  {
+    "page": 4,
+    "table_index": 2,
+    "csv": "output\\pdfplumber\\pdfplumber_table_p4_t2.csv",
+    "rows": 2
+  }
+]

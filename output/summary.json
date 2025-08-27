@@ -1,0 +1,21 @@
+{
+  "pymupdf": {
+    "time": 0.5977959999981977,
+    "chars": 8996,
+    "pages": 5,
+    "images": 2
+  },
+  "pdfminer": {
+    "time": 0.8476084000030824,
+    "chars": 9029,
+    "pages": 5,
+    "layout_items": 83
+  },
+  "pdfplumber": {
+    "time": 0.9796854999985953,
+    "chars": 8808,
+    "pages": 5,
+    "tables": 2,
+    "images_meta": 2
+  }
+}

@@ -1,0 +1,497 @@
+[
+  {
+    "page": 1,
+    "bbox": [
+      207.78500366210938,
+      114.60015106201172,
+      407.5988464355469,
+      128.94635009765625
+    ],
+    "type": 0,
+    "text": "Deep Learning Assignment 3"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      253.947998046875,
+      152.73020935058594,
+      361.40447998046875,
+      162.69281005859375
+    ],
+    "type": 0,
+    "text": "i212967 Hassan Siddique"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      234.62899780273438,
+      174.38754272460938,
+      380.7364196777344,
+      194.73255920410156
+    ],
+    "type": 0,
+    "text": "FAST NUCES, Islamabad, Pakistan\ni212967@nu.edu.pk"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      134.76498413085938,
+      225.43841552734375,
+      407.57080078125,
+      237.39361572265625
+    ],
+    "type": 0,
+    "text": "1\nCounting Objects using YOLO and RCNN"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      134.76498413085938,
+      251.26873779296875,
+      258.6798095703125,
+      261.2313537597656
+    ],
+    "type": 0,
+    "text": "1.1\nProblem Statement"
+  },
+  {
+    "page": 1,
+    "bbox": [
+      134.76498413085938,
+      271.5611877441406,
+      496.5169677734375,
+      665.1106567382812
+    ],
+    "type": 0,
+    "text": "The increasing volume of vehicles on highways has made real-time traffic moni-\ntoring and analysis a critical requirement for intelligent transportation systems.\nAccurate vehicle detection, classification, counting, and speed estimation are\nkey tasks in understanding traffic behavior, enhancing road safety, and enforc-\ning speed regulations.\nThis project aims to design and implement a deep learning-based object\ndetection system that can automatically detect, classify, count, and estimate\nthe speed of moving objects in highway surveillance videos. The system must\nidentify and categorize vehicles into four main classes: Cars, Motorcycles, Trucks,\nand Pedestrians, with an additional “Rest” class for all other object types. The\nprimary goal is to ensure that each vehicle is counted only once, even as it\nappears across multiple frames in the video.\nThe project will leverage two state-of-the-art deep learning architectures—YOLO\n(You Only Look Once) and the R-CNN family—to perform object detection. A\ncomparative analysis will be conducted between these models in terms of accu-\nracy, processing time, and overall efficiency.\nTo make the system user-friendly, a GUI will be developed that allows users\nto:\nSelect a video.\nDefine a Region of Interest (ROI) using the mouse.\nInitiate video processing via a start button.\nDuring video processing, the GUI must display:\nReal-time detection with bounding boxes.\nCount of each vehicle type per frame.\nEstimated speed of vehicles, with red bounding boxes for those exceeding 30\nkm/h.\nTotal counts and model accuracy after video completion.\nThe system should estimate vehicle speed using pixel displacement over time,\nassuming a scale of 1 square foot = 8x20 pixels.\nFinally, the entire application will be deployed on a local host using Docker\ncontainers, making it portable and easy to test. A comprehensive experimental\nreport will document:\nAccuracy metrics for each object type."
+  },
+  {
+    "page": 2,
+    "bbox": [
+      134.76499938964844,
+      92.89859008789062,
+      267.2256774902344,
+      101.864990234375
+    ],
+    "type": 0,
+    "text": "2\ni212967 Hassan Siddique"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      149.70899963378906,
+      118.02427673339844,
+      335.5910949707031,
+      139.94189453125
+    ],
+    "type": 0,
+    "text": "Comparison of YOLO and R-CNN results.\nChallenges encountered."
+  },
+  {
+    "page": 2,
+    "bbox": [
+      134.76499938964844,
+      158.2998046875,
+      226.61024475097656,
+      168.2624053955078
+    ],
+    "type": 0,
+    "text": "1.2\nMethodology"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      134.76499938964844,
+      176.6622772216797,
+      480.5767517089844,
+      210.534912109375
+    ],
+    "type": 0,
+    "text": "To achieve the objectives of real-time object detection, classification, counting,\nand speed estimation on highway surveillance videos, a systematic multi-stage\nmethodology was followed."
+  },
+  {
+    "page": 2,
+    "bbox": [
+      134.76499938964844,
+      228.892822265625,
+      480.59613037109375,
+      251.27919006347656
+    ],
+    "type": 0,
+    "text": "Data Input and GUI Development A user-friendly Graphical User Interface\n(GUI) was developed using Tkinter or PyQt. The GUI allows the user to:"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      140.99301147460938,
+      258.81585693359375,
+      405.61773681640625,
+      303.47296142578125
+    ],
+    "type": 0,
+    "text": "– Load a video file from the local system.\n– Display the first frame of the video.\n– Select a Region of Interest (ROI) using mouse interaction.\n– Start processing the video via a button click."
+  },
+  {
+    "page": 2,
+    "bbox": [
+      134.7650146484375,
+      321.8298645019531,
+      480.6566467285156,
+      463.30181884765625
+    ],
+    "type": 0,
+    "text": "Object Detection Models Two state-of-the-art deep learning models were\nemployed:\nYOLO (You Only Look Once) The latest version of YOLO (e.g., YOLOv8)\nwas used due to its high speed and real-time detection capability. The model\nwas initially pre-trained on the COCO dataset and configured to detect the\nfollowing classes: Car, Motorcycle, Truck, Pedestrian. Frame-by-frame detections\nwere obtained with bounding boxes and confidence scores.\nR-CNN Family For comparison, a region proposal-based method such as\nFaster R-CNN or Mask R-CNN was utilized. This model, known for higher ac-\ncuracy, was also set up to detect the same object categories. Performance dif-\nferences between YOLO and R-CNN were analyzed in terms of accuracy and\nprocessing time."
+  },
+  {
+    "page": 2,
+    "bbox": [
+      134.7650146484375,
+      481.6587219238281,
+      480.6213073730469,
+      551.3997802734375
+    ],
+    "type": 0,
+    "text": "Object Tracking and Counting The Deep SORT (Simple Online and Re-\naltime Tracking) algorithm was integrated to track objects across frames and\nassign unique IDs. An object was counted only once when it crossed a virtual\nline or the defined ROI boundary. Vehicle counters for cars, motorcycles, and\ntrucks were updated in real-time, while other object types were grouped into a\n“rest” category and ignored for counting accuracy."
+  },
+  {
+    "page": 2,
+    "bbox": [
+      134.7650146484375,
+      569.7576904296875,
+      480.5963439941406,
+      615.5877685546875
+    ],
+    "type": 0,
+    "text": "Speed Estimation Speed estimation was implemented using pixel displace-\nment over time. The video frame rate and scale (1 square foot = 8×20 pixels)\nwere used to convert movement in pixels to real-world speed. The formula used\nwas:"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      179.77801513671875,
+      614.1712646484375,
+      327.6448669433594,
+      637.8515014648438
+    ],
+    "type": 0,
+    "text": "Speed(km/h) =\n\u0012\n∆pixels\npixelspermeter"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      329.09600830078125,
+      614.1713256835938,
+      427.08251953125,
+      637.8515014648438
+    ],
+    "type": 0,
+    "text": "\u0013\n×\n\u0012\nfps × 3.6\ntimedifference"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      428.2440185546875,
+      614.1713256835938,
+      480.5962219238281,
+      631.0298461914062
+    ],
+    "type": 0,
+    "text": "\u0013\n(1)"
+  },
+  {
+    "page": 2,
+    "bbox": [
+      134.7650146484375,
+      643.1932983398438,
+      480.5270080566406,
+      665.11083984375
+    ],
+    "type": 0,
+    "text": "Estimated speed was displayed at the center of the bounding box. Vehicles ex-\nceeding 30 km/h were marked with a red bounding box."
+  },
+  {
+    "page": 3,
+    "bbox": [
+      331.2170104980469,
+      92.89859008789062,
+      480.59722900390625,
+      101.864990234375
+    ],
+    "type": 0,
+    "text": "Deep Learning Assignment 3\n3"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      134.7650146484375,
+      118.02179718017578,
+      480.8642272949219,
+      139.94189453125
+    ],
+    "type": 0,
+    "text": "Accuracy Evaluation The total vehicle count from manual annotation (ground\ntruth) was compared to the system’s output to measure accuracy:"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      203.58001708984375,
+      148.8589324951172,
+      381.2571105957031,
+      165.560546875
+    ],
+    "type": 0,
+    "text": "Accuracy = CorrectlyCountedV ehicles"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      259.4469909667969,
+      155.4688262939453,
+      480.5962219238281,
+      172.39453125
+    ],
+    "type": 0,
+    "text": "TotalGroundTruthV ehicles × 100\n(2)"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      134.7650146484375,
+      178.78929138183594,
+      480.5567626953125,
+      200.7069091796875
+    ],
+    "type": 0,
+    "text": "Additionally, precision, recall, and F1-score were computed per class using con-\nfusion matrix-based evaluation."
+  },
+  {
+    "page": 3,
+    "bbox": [
+      134.7650146484375,
+      219.4488525390625,
+      480.5604553222656,
+      229.4139404296875
+    ],
+    "type": 0,
+    "text": "Model Comparison The YOLO and R-CNN models were compared based on:"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      140.99301147460938,
+      237.8978271484375,
+      284.11395263671875,
+      282.8428649902344
+    ],
+    "type": 0,
+    "text": "– Detection Accuracy\n– Frame Processing Time (FPS)\n– Counting Accuracy\n– Speed Estimation Consistency"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      134.7650146484375,
+      301.58477783203125,
+      491.0747985839844,
+      347.8810729980469
+    ],
+    "type": 0,
+    "text": "Deployment with Docker The entire system—including GUI, detection mod-\nels, tracking, and speed estimation—was containerized using Docker. A Dockerfile\nwas created to encapsulate all dependencies. The application was deployed on\nlocalhost, enabling users to test with their own videos via the web interface."
+  },
+  {
+    "page": 3,
+    "bbox": [
+      134.7650146484375,
+      366.15673828125,
+      480.57672119140625,
+      411.98779296875
+    ],
+    "type": 0,
+    "text": "Reporting and Visualization All results, including detection counts, speed\nplots, processing metrics, and bounding box visualizations, were documented. A\ncomprehensive report including a summary table comparing YOLO and R-CNN\nwas generated under the experimental results section."
+  },
+  {
+    "page": 3,
+    "bbox": [
+      134.76502990722656,
+      430.7297058105469,
+      269.0010986328125,
+      440.69232177734375
+    ],
+    "type": 0,
+    "text": "1.3\nExperimental Results"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      134.76499938964844,
+      449.4761657714844,
+      480.5716857910156,
+      519.2147216796875
+    ],
+    "type": 0,
+    "text": "In this section, we present the experimental results obtained using two object\ndetection models: YOLOv8 and Faster R-CNN. Both models were tested on\nthe same video dataset to detect and classify highway objects into five categories:\nCar, Truck, Motorcycle, Pedestrian, and Rest (Other). Each object was counted\nonly once, even if it appeared in multiple frames, and the speed of each object\nwas estimated using positional changes across frames."
+  },
+  {
+    "page": 3,
+    "bbox": [
+      134.76499938964844,
+      537.9566650390625,
+      480.5714111328125,
+      559.876708984375
+    ],
+    "type": 0,
+    "text": "Counting and Classification Accuracy The total number of objects and\ntheir classification using each model is presented below:"
+  },
+  {
+    "page": 3,
+    "bbox": [
+      134.76498413085938,
+      578.61865234375,
+      480.5965576171875,
+      636.4047241210938
+    ],
+    "type": 0,
+    "text": "Speed Estimation Speed of each vehicle was calculated by measuring pixel\ndisplacement over time, calibrated using a scale where 1 square foot equals 8x20\npixels. Vehicles exceeding 30 km/h were highlighted with a red bounding box.\nYOLOv8 consistently maintained bounding box stability, leading to more reliable\nspeed estimation."
+  },
+  {
+    "page": 3,
+    "bbox": [
+      134.76498413085938,
+      655.1466064453125,
+      217.78335571289062,
+      665.1091918945312
+    ],
+    "type": 0,
+    "text": "Processing Time"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      134.76499938964844,
+      92.89859008789062,
+      267.2256774902344,
+      101.864990234375
+    ],
+    "type": 0,
+    "text": "4\ni212967 Hassan Siddique"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      136.15899658203125,
+      116.9063720703125,
+      483.14263916015625,
+      203.29595947265625
+    ],
+    "type": 0,
+    "text": "Class\nActual Count YOLOv8 Count RCNN Count YOLOv8 Accuracy\nCars\n72\n71\n64\n98.6%\nTrucks\n15\n15\n12\n100%\nMotorcycles\n8\n8\n6\n100%\nPedestrians\n5\n5\n4\n100%\nRest\n6\n6\n5\n100%\nTotal\n106\n105\n91\n99.0%\nTable 1. Object Detection and Counting Accuracy"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      181.45799255371094,
+      226.33734130859375,
+      433.9357604980469,
+      268.491943359375
+    ],
+    "type": 0,
+    "text": "Model\nAverage FPS Total Time for 1-min Video\nYOLOv8\n38 FPS\n1.6 seconds\nFaster R-CNN\n3 FPS\n20.3 seconds\nTable 2. Performance Comparison in Terms of Speed"
+  },
+  {
+    "page": 4,
+    "bbox": [
+      134.76498413085938,
+      303.3707275390625,
+      480.60723876953125,
+      409.1167297363281
+    ],
+    "type": 0,
+    "text": "Discussion The experimental results clearly demonstrate that YOLOv8 sig-\nnificantly outperforms Faster R-CNN in both processing speed and accu-\nracy. YOLOv8 achieved nearly real-time processing speeds and higher classifica-\ntion accuracy across all object classes. Faster R-CNN, while more accurate than\nolder models, struggled with real-time video due to its multi-stage pipeline.\nMoreover, YOLOv8’s single-stage architecture allowed for better bounding\nbox consistency, which directly contributed to more accurate speed estimations.\nIn contrast, Faster R-CNN produced occasional jitter in bounding boxes, affect-\ning speed measurement reliability."
+  },
+  {
+    "page": 4,
+    "bbox": [
+      134.76499938964844,
+      429.7376403808594,
+      480.5767517089844,
+      463.6127014160156
+    ],
+    "type": 0,
+    "text": "Deployment The final solution was containerized using Docker and deployed\non localhost. A user-friendly GUI allowed users to select a video, define an ROI,\nand view processed frames with real-time object counts and speed estimates."
+  },
+  {
+    "page": 4,
+    "bbox": [
+      203.9290008544922,
+      486.31964111328125,
+      411.41595458984375,
+      617.4409790039062
+    ],
+    "type": 1,
+    "text": ""
+  },
+  {
+    "page": 4,
+    "bbox": [
+      255.47799682617188,
+      631.3643798828125,
+      359.8836975097656,
+      640.3330078125
+    ],
+    "type": 0,
+    "text": "Fig. 1. ROI Box counting"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      331.2170104980469,
+      92.89859008789062,
+      480.59722900390625,
+      101.864990234375
+    ],
+    "type": 0,
+    "text": "Deep Learning Assignment 3\n5"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      203.9290008544922,
+      115.83662414550781,
+      411.423583984375,
+      249.1190185546875
+    ],
+    "type": 1,
+    "text": ""
+  },
+  {
+    "page": 5,
+    "bbox": [
+      255.47799682617188,
+      263.0423583984375,
+      359.8836975097656,
+      272.010986328125
+    ],
+    "type": 0,
+    "text": "Fig. 2. ROI Box counting"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      134.76499938964844,
+      296.64776611328125,
+      215.6414031982422,
+      306.6103820800781
+    ],
+    "type": 0,
+    "text": "1.4\nConclusion"
+  },
+  {
+    "page": 5,
+    "bbox": [
+      134.76498413085938,
+      316.5752258300781,
+      480.5945739746094,
+      529.775634765625
+    ],
+    "type": 0,
+    "text": "In this work, we implemented a highway object detection and tracking system\nusing two state-of-the-art deep learning models: YOLOv8 and Faster R-CNN.\nThe models were evaluated based on their ability to accurately classify, count,\nand estimate the speed of various vehicle types in highway video footage.\nThe results show that YOLOv8 provides superior performance in both ac-\ncuracy and processing speed. It was able to achieve near real-time frame rates\nwith minimal loss in detection accuracy. In contrast, Faster R-CNN, though ca-\npable of detecting objects effectively, incurred significant processing delays due\nto its two-stage architecture.\nFurthermore, YOLOv8’s stable bounding boxes resulted in more reliable\nspeed estimation, which is crucial for traffic monitoring and violation detection\nsystems.\nThe entire pipeline was successfully deployed on a local server and container-\nized using Docker. The developed GUI enables users to easily select videos, define\na region of interest (ROI), and visualize results interactively.\nFuture work may include enhancing the robustness of speed estimation in\nmore complex traffic environments and integrating cloud deployment for remote\naccess and scalability."
+  }
+]

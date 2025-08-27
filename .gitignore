@@ -1,0 +1,3 @@
+# Ignore Technical_Report.pdf and the virtual environment directory
+Technical_Report.pdf
+pdf_extraction/
